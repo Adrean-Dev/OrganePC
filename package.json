@@ -1,0 +1,24 @@
+{
+  "name": "organepc",
+  "version": "0.0.0",
+  "description": "A simple app that helps you to organize some things from your life.",
+  "homepage": "https://github.com/Adrean-Dev/OrganePC#readme",
+  "bugs": {
+    "url": "https://github.com/Adrean-Dev/OrganePC/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Adrean-Dev/OrganePC.git"
+  },
+  "license": "MIT",
+  "author": "MacMa-Dev",
+  "type": "commonjs",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "devDependencies": {
+    "electron": "^45.7.0"
+  }
+}
